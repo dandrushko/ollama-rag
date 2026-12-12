@@ -1,0 +1,2 @@
+import pathlib,re
+[print(p.name, 'H2', len(re.findall(r'(?am)^## ', t)), 'links', t.count(']('), 'images', t.count(chr(33)+'[')) for p in sorted(pathlib.Path('data/docs').glob('*.md')) for t in [p.read_text(encoding='utf-8')]]
